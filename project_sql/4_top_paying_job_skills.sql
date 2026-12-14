@@ -1,3 +1,10 @@
+/*
+Question: Which skills do the top 100 paying data analyst jobs require?
+- A CTE selects the 100 best paid jobs with a stated salary
+- INNER JOINs add the skills of each job (jobs without listed skills drop out)
+- Returns one row for each job and skill
+*/
+
 WITH top_paying_jobs AS (
     SELECT
         job_id,
@@ -10,7 +17,7 @@ WITH top_paying_jobs AS (
         job_title_short = 'Data Analyst'
         AND salary_year_avg IS NOT NULL
     ORDER BY salary_year_avg DESC
-    LIMIT 10
+    LIMIT 100
 )
 
 SELECT

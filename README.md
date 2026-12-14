@@ -85,6 +85,7 @@ LIMIT 15;
 ```
 
 ![Data analyst job postings by EU country](assets/1_jobs_by_country.png)
+*Bar graph showing the top 15 EU countries by number of data analyst job postings; Claude generated this graph from my SQL query results*
 
 **Findings:**
 - **France** leads with 13,855 postings, about 25% of the top 15 total, followed by **Germany** (7,141) and **Spain** (5,182).
@@ -151,6 +152,7 @@ ORDER BY salary_year_avg DESC;
 ```
 
 ![Skills for the top paying data analyst jobs](assets/2_top_paying_job_skills.png)
+*Bar graph showing the 10 most frequent skills in the top 100 paying data analyst jobs; Claude generated this graph from my SQL query results*
 
 **Findings:**
 - Only 7 of the top 10 postings list any skills, so this is a very small sample.
