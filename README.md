@@ -14,7 +14,7 @@ This project is based on [Luke Barousse's SQL Course](https://lukebarousse.com/s
 1. What are the top paying data analyst jobs?
 2. Which EU countries have the most data analyst job postings?
 3. Which skills are most in demand for data analysts?
-4. Which skills do the top paying jobs require?
+4. Which skills do the top 100 paying jobs require?
 5. Which skills are the most optimal to learn?
 
 ## Tools I Used
@@ -124,7 +124,7 @@ LIMIT 5;
 - **Python** and a visualisation tool (**Tableau** or **Power BI**) complete the top 5.
 
 ### 4. Skills for Top Paying Jobs
-I took the 10 top paying jobs with a CTE and joined them with their required skills.
+I took the 100 top paying jobs with a CTE and joined them with their required skills.
 
 ```sql
 WITH top_paying_jobs AS (
@@ -139,7 +139,7 @@ WITH top_paying_jobs AS (
         job_title_short = 'Data Analyst'
         AND salary_year_avg IS NOT NULL
     ORDER BY salary_year_avg DESC
-    LIMIT 10
+    LIMIT 100
 )
 
 SELECT
