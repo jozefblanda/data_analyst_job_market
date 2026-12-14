@@ -153,10 +153,12 @@ ORDER BY salary_year_avg DESC;
 
 ![Skills for the top paying data analyst jobs](assets/2_top_paying_job_skills.png)
 *Bar graph showing the 10 most frequent skills in the top 100 paying data analyst jobs; Claude generated this graph from my SQL query results*
-
 **Findings:**
-- Only 7 of the top 10 postings list any skills, so this is a very small sample.
-- **Python** appears in 4 of them, while **SQL**, **Excel**, **R** and **Tableau** appear in 3 each.
+- 82 of the top 100 postings list their skills.
+- **Python** (65%) and **SQL** (60%) are the most requested skills in high paying jobs.
+- **Tableau** (44%) and **R** (33%) follow. **Excel** appears in only 21% of them.
+- The list includes senior roles and some research and engineering titles, so it shows where to grow later rather than what a junior needs on day one.
+ 
 
 ### 5. Most Optimal Skills to Learn
 I combined demand with average salary for postings that state a salary. The result is sorted by demand first, so rare niche skills do not dominate the list.
